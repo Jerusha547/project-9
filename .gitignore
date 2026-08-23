@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+pip_audit_before.json
+pip_audit_after.json
